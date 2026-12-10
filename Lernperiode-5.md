@@ -8,7 +8,7 @@
 ### Noten
 > Meine Noten
 Modul 293: 6.0
-Modul 320: 
+Modul 320: 6.0
 Modul 231: 
 
 

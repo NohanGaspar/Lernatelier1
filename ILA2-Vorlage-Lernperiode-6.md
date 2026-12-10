@@ -7,8 +7,7 @@
 
 ### Noten
 M231: 6
-M320: ?
-M231: 6
+M320: 6
 M426: ?
 M346v3: ?
 165: ?
@@ -57,7 +56,7 @@ Beispiele:
 
 - [x] die Funktion Keyreading fertig aufteilen in mindestens 1 andere Funktion
 - [x] den Fehler beheben das das Spiel nicht aufhört wenn die currentlayer == 7
-- [ ] Den Logikfehler in der Combat Funktion beheben
+- [x] Den Logikfehler in der Combat Funktion beheben
 
 #### Tagesreflexion
 <!--
@@ -143,9 +142,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] [x] Die Minispiel Methode in der Klasse Relic fertig auftstellen
+- [x] Die Minispiel Methode in der Klasse Relic fertig auftstellen
 - [ ] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. (Warscheinlich keine Zeit).
-- [ ] wenn noch zeit übrig noch nächsten Projekt planen.
+- [x] wenn noch zeit übrig noch nächsten Projekt planen.
 
 #### Tagesreflexion
 <!--
@@ -155,7 +154,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich die ganze Minispiel Methode in der Klasse Relic fertig implementiert.
 
 
 ### Planung 04.12.2026
@@ -165,9 +164,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [x] Alle Dienste und Einstellungen löschen in AWS nach den Modul 346v3
+- [x] Claude instalieren + mich über Codex und Claud code informieren
+- [ ] Die Klasse Relic sollte erweitert werden sodas die Objekte der Klasse mit den Werten vom Spiler intaragieren können
 
 #### Tagesreflexion
 <!--
@@ -177,7 +176,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich an einer Methode in der Klasse Relic gearbeitet die 3 verschiedene Klassen beeinflusst für die Kampflogik mit der Klasse Boss
 
 
 ### Planung 11.12.2026
@@ -187,9 +186,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] eine Funktion schreiben um den Text zu zentrieren in der Console
+- [ ] den Logikfehler in Programm.cs beheben
+- [ ] eine neue Methode einbauen in der Klasse Boss.cs für die Berechnung von schaden (Minispiel)
 
 #### Tagesreflexion
 <!--
