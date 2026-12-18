@@ -76,7 +76,7 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse.
+- [x] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse.
 - [x] eine Methode einbauen dammit ich bei gezielte Locations Objekte die Random reinenfolge überschreiben cann (warscheinlich mit switch case).
 - [x] Combat Methode Fertig ausbauen dammit es auch mit Boss.cs auch funktioniert.
 
@@ -122,7 +122,7 @@ Beispiele:
 
 - [x] Die Minispiel Methode in der Klasse Relic fertig auftstellen (oder zumindest zur hälfte fertig).
 - [x] Ein Beispielscode zum Design Patern: Observer Pater fertig erstellen.
-- [ ] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. (Warscheinlich keine Zeit).
+- [x] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. (Warscheinlich keine Zeit).
 
 #### Tagesreflexion
 <!--
@@ -143,7 +143,7 @@ Beispiele:
 -->
 
 - [x] Die Minispiel Methode in der Klasse Relic fertig auftstellen
-- [ ] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. (Warscheinlich keine Zeit).
+- [x] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. (Warscheinlich keine Zeit).
 - [x] wenn noch zeit übrig noch nächsten Projekt planen.
 
 #### Tagesreflexion
@@ -166,7 +166,7 @@ Beispiele:
 
 - [x] Alle Dienste und Einstellungen löschen in AWS nach den Modul 346v3
 - [x] Claude instalieren + mich über Codex und Claud code informieren
-- [ ] Die Klasse Relic sollte erweitert werden sodas die Objekte der Klasse mit den Werten vom Spiler intaragieren können
+- [x] Die Klasse Relic sollte erweitert werden sodas die Objekte der Klasse mit den Werten vom Spiler intaragieren können
 
 #### Tagesreflexion
 <!--
@@ -186,9 +186,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] eine Funktion schreiben um den Text zu zentrieren in der Console
-- [ ] den Logikfehler in Programm.cs beheben
-- [ ] eine neue Methode einbauen in der Klasse Boss.cs für die Berechnung von schaden (Minispiel)
+- [x] eine Funktion schreiben um den Text zu zentrieren in der Console
+- [x] den Logikfehler in Programm.cs beheben
+- [x] eine neue Methode einbauen in der Klasse Boss.cs für die Berechnung von schaden (Minispiel)
 
 #### Tagesreflexion
 <!--
@@ -198,7 +198,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich den Ablauf von der Spielschleife für die Methoden der Klasse Relic angepasst und eine neue Methode in Program eingeführt um den Text in der Konsole automatisch zu zentrieren (es funktioniert aber aus einen unbekannten Grund nicht immer). Am Schlus habe ich noch 30 min an der Methode in der Klasse Boss.cs programmiert.
 
 
 ### Planung 18.12.2026
@@ -208,9 +208,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [x] Den Fehler in der methode um den Text zentrieren finden und beheben
+- [x] Die Methode für die Berechnung von schaden fertig machen.
+- [x] Die Klasse Boss.cs weiter ausbauen mit eine Attack Methode die anders funktioniert als die Monster Klasse. 
 
 #### Tagesreflexion
 <!--
@@ -220,7 +220,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich Den Fehler in der methode um den Text zentrieren gelöst. Ich habe mit hilfe von Aaron die Methode für die Berechung der Warscheinlichkeit fertig erstellt. Die Minispiel Methode in der Klasse Boss fertig erstellt
 
 ## Lernperiode Reflexion
 <!--
@@ -231,4 +231,8 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode hatte ich viel Mühe, den Aufwand für meine Ziele richtig einzuschätzen. Ich hatte zum Beispiel für mein letztes Ziel mit der Klasse Boss.cs ungefähr 2–3 Stunden eingeplant, aber am Schluss habe ich gemerkt, dass es doch viel mehr Aufwand war. Bei der nächsten Lernperiode werde ich mir mehr Zeit nehmen, um den Aufwand für meine Ziele besser einschätzen zu können.
+
+In der vorherigen Lernperiode hatte ich eigentlich vor, nicht mehr an diesem Projekt weiterzuarbeiten, da ich auch noch eine andere Programmiersprache wie zum Beispiel Python lernen wollte. Als ich aber in den Ferien an diesem Projekt gearbeitet habe, wollte ich immer mehr Funktionen hinzufügen, da ich das Gefühl hatte, dass noch einige Sachen fehlten. Schlussendlich habe ich heute dieses Projekt abgeschlossen.
+
+Am Anfang konnte ich nicht sehr effizient arbeiten, da meine Codestruktur ziemlich schlecht war. Deswegen musste ich zu Beginn dieser Lernperiode ziemlich viel Refactoring machen.
